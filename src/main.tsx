@@ -3,7 +3,7 @@ import ReactDOM from "react-dom/client";
 import { Provider } from "react-redux";
 import { store } from "./app/store";
 import App from "./App";
-import "./App.css"; // Изменили index.css на App.css
+import "./App.css";
 
 const container = document.getElementById("root");
 
